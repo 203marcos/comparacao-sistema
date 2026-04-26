@@ -1,0 +1,15 @@
+{
+  "system_label": "windows",
+  "total_requests": 30,
+  "success": 30,
+  "fail": 0,
+  "success_rate_pct": 100.0,
+  "total_time_s": 60.56056160000003,
+  "throughput_rps": 0.49537189232406303,
+  "latency_min_ms": 2007.8028000000359,
+  "latency_mean_ms": 2018.6662633333451,
+  "latency_p50_ms": 2021.0171999999602,
+  "latency_p95_ms": 2031.2727650000284,
+  "latency_max_ms": 2032.8627999999753,
+  "latency_stdev_ms": 8.809355008636771
+}

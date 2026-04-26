@@ -1,0 +1,15 @@
+{
+  "system_label": "wsl2",
+  "total_requests": 30,
+  "success": 30,
+  "fail": 0,
+  "success_rate_pct": 100.0,
+  "total_time_s": 60.08598131200006,
+  "throughput_rps": 0.49928451437321464,
+  "latency_min_ms": 2001.6668890000346,
+  "latency_mean_ms": 2002.8525506666408,
+  "latency_p50_ms": 2002.1862984999643,
+  "latency_p95_ms": 2003.5097876998407,
+  "latency_max_ms": 2018.3649479999985,
+  "latency_stdev_ms": 2.9344827544046246
+}
